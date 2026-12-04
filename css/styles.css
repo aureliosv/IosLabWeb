@@ -1,5 +1,6 @@
 /* ==========================================================================
    iOS Development Lab · Facultad de Ingeniería, UNAM
+   Design System & Stylesheet — Guided by Emil Kowalski Skills & Modern Web Guidance
    ========================================================================== */
 
 :root {
@@ -625,6 +626,19 @@ button {
 
 .hero-title-accent {
   color: var(--swift-orange);
+}
+
+.hero-free-legend {
+  margin: -0.35rem 0 1.25rem;
+  font-size: clamp(1.3rem, 2.1vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.022em;
+  color: #4da3ff;
+}
+
+:root[data-theme="light"] .hero-free-legend {
+  color: #0066cc;
 }
 
 .hero-lead {
