@@ -1,0 +1,22 @@
+{
+  "cursos": {
+    "swiftui": {
+      "nombre": "Mi Primera App con SwiftUI",
+      "texto": "Inscríbete",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdDY8WNVYcSVvZG-Gnk_ND4Trf326Dpxake1bataklCRiit3g/viewform?usp=header",
+      "activo": true
+    },
+    "spritekit": {
+      "nombre": "Desarrollo de Videojuegos con SpriteKit y SwiftUI",
+      "texto": "Inscríbete",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeAIPFB4owHkoFG7Zpumax28vQehE-3wYoZbWze278RBgDDEg/viewform?usp=dialog",
+      "activo": true
+    },
+    "humanai": {
+      "nombre": "Diseño de Apps con IA Centrada en Humanos",
+      "texto": "Inscríbete",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSflftMJMNm9b_FMrHgY7c0SFFcxL6B3gFGRmEi3QI5tRpt8AQ/viewform?usp=dialog",
+      "activo": true
+    }
+  }
+}
